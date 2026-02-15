@@ -1,0 +1,67 @@
+.container {
+    padding: 40px;
+    font-family: sans-serif;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.main-text {
+    margin: 0;
+    color: #5e4778;
+}
+
+.main-btn {
+    padding: 12px 24px;
+    background-color: #5e4778;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer,
+}
+
+.about-text {
+    max-width: 700px;
+    line-height: 1.8;
+}
+
+.container_apart {
+    width: 600px;
+    height: 300px;
+    margin-top: 40px;
+    padding: 20px;
+    background: #ddc0f0;
+    border-radius: 8px;
+}
+
+.address {
+    display: block;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: #333;
+}
+
+.address_input {
+    width: 500px;
+    height: 50px;
+    padding: 10px 8px;
+    margin-top: 50px;
+}
+
+.address_btn {
+    width: 500px;
+    height: 50px;
+    margin-top: 50px;
+    background-color: azure;
+    color: black;
+    border: none;
+    border-radius: 10px;
+}
