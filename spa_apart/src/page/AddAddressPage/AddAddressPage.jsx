@@ -2,44 +2,61 @@ import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 
 const AddApartPage = () => {
-  const [body, setBody] = useState("");
+  const [address, setAddress] = useState("");
+  const [houseNum, setHouseNum] = useState("");
+  const [square, setSquare] = useState("");
+  
   const navigate = useNavigate();
 
-  const handleSave = async () => {
-    if (body.trim().length < 5) {
-      alert("Заполните адрес корректно!");
+  const handleNext = () => {
+    if (address.trim().length < 3 || !houseNum || !square) {
+      alert("Заполните все поля корректно!");
       return;
     }
 
-    console.log("Сохранено:", body);
-    alert("Адрес успешно добавлен!");
-    navigate("/");
+    const tempData = { address, house_num: houseNum, square };
+    localStorage.setItem("temp_apart", JSON.stringify(tempData));
+
+    navigate("/add_description_apart");
   };
 
   return (
     <div>
       <button 
         className="main-btn"
-        onClick={() => navigate("/")}
-      >  ← Назад </button>
+        onClick={() => navigate("/")}> ← Назад </button>
 
       <h2>Добавление адреса квартиры</h2>
       
       <div className="container_apart">
         <label className="address">
-          Введите полный адрес: 
+          Введите данные: 
           <input 
             type="text" 
-            placeholder="ул. Пушкина, д. 10" 
+            placeholder=" адрес " 
             className="address_input" 
-            value={body} 
-            onChange={(e) => setBody(e.target.value)}
+            value={address} 
+            onChange={(e) => setAddress(e.target.value)}
+          />
+          <input 
+            type="text" 
+            placeholder=" номер дома " 
+            className="address_input" 
+            value={houseNum} 
+            onChange={(e) => setHouseNum(e.target.value)}
+          />
+          <input 
+            type="number" 
+            placeholder="площадь квартиры (в м²) " 
+            className="address_input" 
+            value={square} 
+            onChange={(e) => setSquare(e.target.value)}
           />
         </label>
         
         <button 
           className="address_btn" 
-          onClick={handleSave}> Сохранить адрес </button>
+          onClick={handleNext}> Добавить и продолжить </button>
       </div>
     </div>
   );
