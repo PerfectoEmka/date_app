@@ -1,0 +1,11 @@
+.main_layout {
+  display: flex;
+  gap: 30px;
+}
+
+.layout_btns {
+  padding: 10px;
+  margin: 10px;
+  background: #000;
+  border-radius: 10px;
+}
