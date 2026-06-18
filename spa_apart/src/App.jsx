@@ -10,6 +10,7 @@ import InputMainPage from './page/InputMainPage/InputMainPage';
 import InputOtherPage from './page/InputOtherPage/InputOtherPage';
 import LoadFiles from './page/LoadFiles/LoadFiles';
 import InputControl from './components/InputControl/InputControl';
+import DateRequest from './page/DateRequest/DateRequest';
 
 function App() {
   return (
@@ -23,7 +24,8 @@ function App() {
         <Route path='/input_other/:name/:f_name/:l_name' element={<InputOtherPage/>} /> */}
 
         {/* <Route path='/' element={<LoadFiles/>} /> */}
-        <Route path='/' element={<InputControl/>} />
+        {/* <Route path='/' element={<InputControl/>} /> */}
+        <Route path='/' element={<DateRequest/>} />
 
         {/* <Route path="*" element={<NotFound/>}/> */}
       </Routes>

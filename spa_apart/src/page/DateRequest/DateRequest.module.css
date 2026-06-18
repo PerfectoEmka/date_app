@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600&display=swap');
+
+.page {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ffe0f0 0%, #ffd6e7 50%, #ffb3d1 100%);
+  color: #333;
+  font-family: 'Nunito', sans-serif;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 2rem;
+}
+
+/* ── Question view ─────────────────────── */
+
+.bearEmoji {
+  font-size: 5rem;
+  margin-bottom: 0.5rem;
+  animation: bounce 1.5s ease-in-out infinite;
+}
+
+.heading {
+  font-size: 2.2rem;
+  font-family: 'Pacifico', cursive;
+  color: #c2185b;
+  text-align: center;
+  margin-bottom: 2rem;
+  line-height: 1.4;
+}
+
+.yesWrap {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.yesBtn {
+  background: #e91e8c;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 0.8em 2.2em;
+  font-size: 1.2rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 4px 18px rgba(233, 30, 140, 0.35);
+}
+
+.yesBtn:hover {
+  transform: scale(1.07);
+  border-color: transparent !important;
+  box-shadow: 0 6px 24px rgba(233, 30, 140, 0.5);
+}
+
+.noBtn {
+  position: fixed;
+  background: #bbb;
+  color: #fff;
+  border: 2px solid #aaa;
+  border-radius: 12px;
+  padding: 0.7em 1.6em;
+  font-size: 1.05rem;
+  font-family: inherit;
+  cursor: default;
+  user-select: none;
+  transition: none;
+  z-index: 999;
+}
+
+.noBtn:hover {
+  border-color: #aaa !important;
+  background: #bbb;
+}
+
+/* ── Celebration view ──────────────────── */
+
+.celebrationHeading {
+  font-size: 2rem;
+  font-family: 'Pacifico', cursive;
+  color: #c2185b;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  animation: heartbeat 1.4s ease-in-out infinite;
+}
+
+.gifCard {
+  animation: bounceIn 0.6s ease forwards;
+  margin-bottom: 1.5rem;
+}
+
+.subText {
+  font-size: 1.3rem;
+  color: #ad1457;
+  text-align: center;
+}
+
+.heart {
+  position: fixed;
+  bottom: -60px;
+  animation: floatUp linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ── Keyframes ─────────────────────────── */
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  14%       { transform: scale(1.15); }
+  28%       { transform: scale(1); }
+  42%       { transform: scale(1.2); }
+  70%       { transform: scale(1); }
+}
+
+@keyframes bounceIn {
+  0%   { transform: scale(0.3); opacity: 0; }
+  60%  { transform: scale(1.1); }
+  80%  { transform: scale(0.95); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes floatUp {
+  0%   { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-110vh) scale(0.5); opacity: 0; }
+}
